@@ -1,0 +1,12 @@
+name: mcp-live
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        required: false
+        default: ""
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 90
